@@ -1,0 +1,12 @@
+{
+  "seeds": 20,
+  "old_median_turnaround_min": 551.1,
+  "batched_only_median_turnaround_min": 68.4,
+  "new_median_turnaround_min": 54.7,
+  "old_compute_share": 0.401,
+  "end_to_end_speedup": 10.08,
+  "compute_speedup": 4.97,
+  "episodes_computed_old": 1200,
+  "episodes_computed_new": 320,
+  "cache_hits_new": 400
+}
